@@ -1,0 +1,1 @@
+As our code uses MongoDB although we have created an online instance at [mlab](https://mlab.com/) the user will not have to install nothing related to it. We can say that the program is close to be ready to use, the only thing that will be needed is to download/install [Maven](https://maven.apache.org/).
