@@ -1,1 +1,11 @@
-Welcome to the Loader_i2a wiki!
+# Welcome to the Loader_i2a wiki!
+
+## Index
+1. How to download and install Maven
+2. How to run the application
+3. Meetings
+
+### Contributors
+* Jesús Atorrasagasti
+* Juan Aza
+* Lorena Castillero
